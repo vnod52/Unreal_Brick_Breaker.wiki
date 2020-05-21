@@ -15,6 +15,48 @@ I will be developing this application using Unreal 4 engine. The aim is create t
 ***
 ## Graphical User Interface
 ***
-SFSFDS
-SDFSFS
-SF
+### Widgets
+1. Main Menu - Will consist of 3 buttons - Start Game, How to play, Exit
+2. Game Screen - Has bricks, platform, ball, score and number of balls counter
+3. Game End - UI that pops up if its game over or player wins, gives option to restart or exit
+
+### Music
+* Background music
+* Brick destroy sfx
+* Ball bounce sfx
+* Win sfx
+* Lose sfx
+
+***
+## Primary and Secondary Features
+***
+### Primary Features
+* Single player
+* Player controlled moving platform
+* Bricks that can be destroyed
+* Moving Ball to destroy bricks
+* Be able to shot ball up on initial game start
+
+### Secondary Features
+* Score counter
+* Number of balls remaining
+
+###  Game Input
+* PC - Keyboard
+  * platform movement - Left and Right arrow keys
+  * ball initial release -  space bar
+* Mobile Device - Touch Gestures
+  * platform movement - swipe left or right
+  * ball initial release -  tap on screen
+
+***
+## Flowchart
+***
+
+***
+## Wireframe
+***
+
+***
+## Gameplay
+***
