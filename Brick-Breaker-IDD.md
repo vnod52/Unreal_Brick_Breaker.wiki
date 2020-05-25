@@ -52,8 +52,7 @@ I will be developing this application using Unreal 4 engine. The aim is create t
 ***
 ## Flowchart
 ***
-![](file:///C:/Users/vnod5/Desktop/BrickBreakerFlowChart.JPG)
-***
+![](https://raw.githubusercontent.com/vnod52/Unreal_Brick_Breaker/master/BrickBreakerFlowChart.JPG)***
 ## Wireframe
 ***
 
