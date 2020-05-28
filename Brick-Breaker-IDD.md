@@ -40,6 +40,8 @@ I will be developing this application using Unreal 4 engine. The aim is create t
 ### Secondary Features
 * Score counter
 * Number of balls remaining
+* Power ups add
+* Play sfx when ball hits/launches
 
 ###  Game Input
 * PC - Keyboard
